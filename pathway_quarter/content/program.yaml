@@ -1,0 +1,302 @@
+# Pathway Quarter: the program content.
+# Plain YAML so anyone can edit it without touching code.
+# Run `pathway validate` after editing; the build refuses content that breaks the rules in models.py.
+
+title: Pathway Quarter
+subtitle: One quarter. One target. Something real you built, running on your own work.
+publisher: Pathway Careers, a program of Sustainable Communications
+tagline: "Data-Driven, Sustainable Results."
+promise: >-
+  In twelve weeks you go from knowing about AI and job searching to owning results:
+  a tailored resume, a network you have started, interview stories you can tell,
+  and one AI helper that does a real task from your own work. Long enough to finish
+  something. Short enough that you can't drift.
+
+principles:
+  - name: Human in the lead
+    text: >-
+      AI drafts, people decide. Every AI output in this program is a starting point that a
+      learner or coach reviews before it is used, sent or submitted.
+  - name: Human-centered design
+    text: >-
+      We start from the learner's real work, their strengths and their constraints, and test
+      each piece with the people who will use it.
+  - name: Target-first learning
+    text: >-
+      Learning attached to one real task compounds; learning without a target fades.
+      Each learner brings one role they are aiming for and one task they want to improve.
+  - name: Access for everyone
+    text: >-
+      Three ways in, including a reduced emerging-market rate, so cost isn't what decides
+      who gets to build. Pages aim for WCAG 2.2 AA.
+
+ways_in:
+  - name: One-to-one
+    text: Dedicated coaching time on your own target and task, with a limited number of places per cohort.
+  - name: Small cohort
+    text: The same method at a lower cost. You learn from other people's targets alongside your own.
+  - name: Emerging-market tier
+    text: A reduced rate for learners outside high-income markets, with hybrid workshops and the online program.
+
+packages:
+  - name: Career Mapping
+    text: Clear direction, confidence in your decisions and a personal plan.
+    weeks: [0, 1, 2, 3]
+  - name: Interview Coaching
+    text: Resume review and one-to-one interview practice.
+    weeks: [4, 5, 6, 11]
+  - name: Placement and Beyond
+    text: Coaching through applications and introductions to employers.
+    weeks: [7, 8, 9, 12]
+  - name: Multiple Income Streams
+    text: Starting a business, funding options, and bidding for contracts and consultancies.
+    weeks: [10, 12]
+
+phases:
+  - id: target
+    name: Target
+    color: sdg-04
+    summary: Choose one role and one real task. Everything else builds on them.
+  - id: story
+    name: Story
+    color: sdg-08
+    summary: Turn your experience into evidence an employer can scan in seconds.
+  - id: network
+    name: Network
+    color: sdg-17
+    summary: Start relationships that outlast this search.
+  - id: build
+    name: Build and launch
+    color: sdg-09
+    summary: Build one AI helper, practise your stories, and plan your next quarter.
+
+weeks:
+  - week: 0
+    phase: target
+    title: Screening conversation
+    gain: You leave knowing whether this quarter fits you, and with your target written down.
+    points:
+      - A short call with a coach about your work, your goals and the time you really have.
+      - You name one role you are aiming for and one task you do often that eats your time.
+      - "The coach tells you honestly whether an AI helper is the right answer for that task. Sometimes a checklist or a template is better."
+    build: A one-paragraph target statement, agreed with your coach.
+    coach_move: Listen for the task the learner complains about most. That is usually the best build project.
+    quiz:
+      - q: What do you bring to the screening conversation?
+        options: [A finished resume, One target role and one real task from your work, A list of AI tools you have tried]
+        answer: 1
+        why: The program is target-first. One role and one task give every week something real to work on.
+      - q: What happens if an AI helper is not the right answer for your task?
+        options: [You are removed from the program, The coach says so and suggests a simpler fix, You build one anyway]
+        answer: 1
+        why: Honesty first. Sometimes a template or checklist solves the problem better than AI.
+
+  - week: 1
+    phase: target
+    title: Your strengths, your direction
+    gain: A clear picture of what you do best and the roles that use it.
+    points:
+      - Name your top strengths with evidence. Use a strengths assessment if you have one, or ask three people who know your work.
+      - Strengths point to roles where you will do well and enjoy the work.
+      - Weaknesses are managed, not hidden. Plan around them honestly.
+    build: A strengths map linking three strengths to examples from your work.
+    coach_move: Ask for a story behind each strength. A strength without a story is a guess.
+    quiz:
+      - q: What makes a strength credible to an employer?
+        options: [Listing it in a skills section, A specific example of you using it, Choosing an impressive word]
+        answer: 1
+        why: Evidence beats adjectives. Each strength needs a short story.
+
+  - week: 2
+    phase: target
+    title: SMART goals for one quarter
+    gain: Goals you can act on this week and measure by the end of the quarter.
+    points:
+      - "SMART means Specific, Measurable, Achievable, Relevant and Time-bound."
+      - Set one quarter goal and three small weekly actions that move it forward.
+      - Base each goal on at least one of your strengths.
+    build: One quarter goal plus three action goals, written down and shared with your coach.
+    coach_move: Check every goal for a number and a date. If either is missing, it is still a wish.
+    quiz:
+      - q: In SMART, what does the T stand for?
+        options: [Targeted, Time-bound, Tested]
+        answer: 1
+        why: A goal needs a deadline you can check.
+      - q: Why tie goals to strengths?
+        options: [It makes goals sound better, Goals built on strengths are more likely to be reached, Employers ask for it]
+        answer: 1
+        why: You make faster progress using what you already do well.
+
+  - week: 3
+    phase: target
+    title: Three target postings
+    gain: Three real job postings that guide every edit for the rest of the quarter.
+    points:
+      - Pick three current postings you could apply for during or right after the quarter.
+      - Match each one on required education, skills, industry and function, then on commute, pay and culture.
+      - "Highlight the words that repeat across all three. Those are your keywords."
+    build: Three saved postings with their repeated keywords highlighted.
+    coach_move: Steer the learner away from roles far above their current level; stretch, don't leap.
+    quiz:
+      - q: Why use three postings instead of one?
+        options: [To apply faster, Repeated words across them reveal the keywords that matter, Employers require three]
+        answer: 1
+        why: Patterns across postings show what the market actually asks for.
+
+  - week: 4
+    phase: story
+    title: A resume that reads in seconds
+    gain: A clean, scannable resume that hiring software and people can both read.
+    points:
+      - Use a simple layout with standard headings, no tables or images, and save it as a PDF.
+      - Write for the reader first; keep sentences short and consistent in tense.
+      - Include keywords from your target postings honestly. Never hide text or stuff keywords.
+      - AI can check grammar and clarity. You check that every claim is true.
+    build: A clean first draft, proofread by you and reviewed by your coach.
+    coach_move: Read the top third aloud together. If it doesn't say who the learner is in ten seconds, rewrite it.
+    quiz:
+      - q: Which file format is safest for sending a resume?
+        options: [PDF, An image file, A spreadsheet]
+        answer: 0
+        why: A PDF keeps your layout the same on every screen.
+      - q: What is the right way to use keywords?
+        options: [Hide them in white text, Use the posting's words where they truthfully describe your work, Repeat each one ten times]
+        answer: 1
+        why: Honest, natural keywords help both software and people see the match.
+
+  - week: 5
+    phase: story
+    title: Impact bullets
+    gain: Bullets that show what changed because you were there.
+    points:
+      - "Write each bullet as Action, Result, Impact: a strong verb, what you achieved, and why it mattered."
+      - Add a number wherever you honestly can, such as people served, time saved or money raised.
+      - Experience from volunteering, school, family business and community work counts.
+    build: Five impact bullets mapped to keywords from your three postings.
+    coach_move: After each bullet, ask "so what happened next?" until there is a result and an impact.
+    quiz:
+      - q: What does an impact bullet start with?
+        options: [A job title, A strong action verb, The word "Responsible"]
+        answer: 1
+        why: Starting with the action puts your contribution first.
+      - q: Where can transferable skills come from?
+        options: [Only paid jobs, Any experience, including volunteering and community work, Only formal training]
+        answer: 1
+        why: Employers care about what you can do, wherever you learned it.
+
+  - week: 6
+    phase: story
+    title: Tailor to one posting
+    gain: One application-ready resume matched to a real opening.
+    points:
+      - Reorder sections so the posting's priorities come first.
+      - Swap in bullets that prove the posting's top three requirements.
+      - Keep your online profile consistent with the resume on titles and dates.
+    build: One tailored resume and a short cover note, ready to send after review.
+    coach_move: Have the learner point to where each top requirement is proven. Gaps become next week's networking questions.
+    quiz:
+      - q: What changes when you tailor a resume?
+        options: [Your job history dates, The order and choice of content, Nothing; one resume fits all]
+        answer: 1
+        why: Facts stay the same. Emphasis changes for each opening.
+
+  - week: 7
+    phase: network
+    title: Your 30-second introduction
+    gain: An introduction you can adapt to any room without sounding scripted.
+    points:
+      - "Three parts: who you are, one result you are proud of, and what you are looking for."
+      - Adjust it for an interview, a networking event and a request for advice.
+      - End with a question or a clear next step, not a full stop.
+    build: Three versions of your introduction, each under 30 seconds out loud.
+    coach_move: Time it. Then ask the learner to say it again, shorter, without notes.
+    quiz:
+      - q: How should an introduction end?
+        options: [With your full work history, With a question or next step, With your salary expectations]
+        answer: 1
+        why: An introduction opens a conversation; it isn't a speech.
+
+  - week: 8
+    phase: network
+    title: Advice conversations
+    gain: Your first conversations with people doing the work you want.
+    points:
+      - Ask for 20 minutes of advice, not a job. People say yes to curiosity.
+      - Prepare three questions about their path, their team's challenges and what they wish they had known.
+      - Send a thank-you within 24 hours and share one thing you will do with their advice.
+    build: Two advice conversations booked and a thank-you template ready.
+    coach_move: Help the learner find one person through people they already know before cold outreach.
+    quiz:
+      - q: What should you ask for when reaching out?
+        options: [A job, Twenty minutes of advice, A referral in the first message]
+        answer: 1
+        why: A specific, modest ask respects their time and builds trust.
+
+  - week: 9
+    phase: network
+    title: Your online presence
+    gain: A profile that tells the same story as your resume and invites the right people in.
+    points:
+      - Write a headline that names the role you want and the value you bring.
+      - Personalise every connection request with one line about why you are connecting.
+      - Share or comment on one useful post a week in your field.
+    build: An updated profile and five personalised connection requests sent.
+    coach_move: Review the headline together; it should make sense to someone outside the field.
+    quiz:
+      - q: What makes a connection request more likely to be accepted?
+        options: [The default message, One personal line about why you are connecting, A link to your resume]
+        answer: 1
+        why: A personal reason shows you are building a relationship, not collecting contacts.
+
+  - week: 10
+    phase: build
+    title: Build one AI helper for one real task
+    gain: Something running on your own work, and you know why every part of it works.
+    points:
+      - "Start from the task you named at screening. Write down the steps you do by hand today."
+      - "A good first helper does four things: gathers the inputs, checks them against your rules, reports what it found, and pauses for your approval before anything changes."
+      - Keep private and confidential data out of tools your employer hasn't approved.
+      - Test it on real examples and keep a short log of what it got wrong.
+    build: A working helper, a one-page description of how it works, and a log of three test runs.
+    coach_move: Ask where the human approves. If nobody does, the helper isn't finished.
+    quiz:
+      - q: Which step should a first AI helper always include?
+        options: [Sending results automatically, A pause for a person to approve before changes, Deleting old records]
+        answer: 1
+        why: Human in the lead. People approve anything that changes real work.
+      - q: Where should a first AI project come from?
+        options: [A trending tool, A real task you already do by hand, The hardest problem in your company]
+        answer: 1
+        why: A real, familiar task lets you judge whether the helper is right.
+
+  - week: 11
+    phase: build
+    title: Interview stories
+    gain: Stories that prove your strengths under pressure.
+    points:
+      - "Use STAR plus Reflect: Situation, Task, Action, Result, and what you learned."
+      - Focus on your own role, use action verbs and give a number where you can.
+      - Prepare one story per top requirement in your target posting, plus your AI helper as a story about learning fast.
+    build: Five stories and one mock interview with your coach.
+    coach_move: Listen for "we". Ask, "What did you do?" until the learner's own actions are clear.
+    quiz:
+      - q: What does the extra R in STAR plus Reflect add?
+        options: [A second result, What you learned and how you would use it, A reference]
+        answer: 1
+        why: Reflection shows self-awareness and links the story to the new role.
+
+  - week: 12
+    phase: build
+    title: Demo day and your next quarter
+    gain: Proof you can show, and a plan so the momentum keeps going.
+    points:
+      - Show your AI helper and tell its story in two minutes.
+      - Send your tailored application and track every application in one place.
+      - Plan your next quarter with one new target and two check-ins with your coach or peers.
+    build: A demo, a sent application, and a next-quarter plan.
+    coach_move: Celebrate what was built. Then put the next two check-ins in both calendars.
+    quiz:
+      - q: Why plan the next quarter now?
+        options: [It is required paperwork, Momentum fades without a next target and dates, To get a certificate]
+        answer: 1
+        why: A new target and fixed check-ins keep learning attached to real work.

@@ -1,0 +1,125 @@
+# Job-type tracks. The twelve weeks stay the same; a track swaps the examples.
+# Examples are illustrative practice material, not real people or guaranteed facts.
+# Learners and coaches replace them with their own, verified details (human in the lead).
+# Add a track with `pathway new-track` or by copying one block below.
+
+- id: any
+  name: Any role
+  roles: [The role named in your screening target]
+  keywords: [The words repeated across your three target postings]
+  where: [LinkedIn, Indeed, Company career pages, Your professional associations]
+  ai_task: Summarise new postings each week against your keyword list and flag the best three for you to review.
+  bullet: {action: Organized, result: a weekly volunteer schedule for 40 people, impact: cutting no-shows by half}
+  story_question: Tell me about a time you improved how something worked.
+  intro: {role: a professional building my next career step, win: organized a 40-person volunteer schedule that cut no-shows by half}
+  coach_move: Anchor every example in the learner's own three postings.
+
+- id: technology
+  name: Technology
+  roles: [IT support specialist, QA tester, Junior developer, Business analyst, Cloud support associate]
+  keywords: [Troubleshooting, SQL, Python, Cloud fundamentals, Ticketing systems, Documentation]
+  where: [LinkedIn, Dice, Company career pages, Local tech meetups]
+  ai_task: Draft first responses to common help-desk tickets from your team's own knowledge base, for a person to edit and send.
+  bullet: {action: Automated, result: a weekly status report with Python, impact: saving four hours of manual work each week}
+  story_question: Tell me about a technical problem you solved under time pressure.
+  intro: {role: an IT support specialist growing into cloud operations, win: automated a weekly report that saves my team four hours}
+  coach_move: Help the learner finish one small project they can show on GitHub.
+
+- id: data
+  name: Data and databases
+  roles: [Data analyst, Database administrator, Reporting analyst, Data quality specialist]
+  keywords: [SQL, Data quality, Dashboards, Backups and recovery, Performance tuning, Documentation]
+  where: [LinkedIn, Company career pages, User groups for your database platform]
+  ai_task: Run routine readiness checks, compare results with last month, and draft a summary that waits for a person's approval.
+  bullet: {action: Built, result: a monthly data-quality check across 12 tables, impact: catching errors before they reached leadership reports}
+  story_question: Describe a time you found and fixed a problem in data before it caused harm.
+  intro: {role: a data professional who makes reports people trust, win: built a monthly data-quality check that catches errors early}
+  coach_move: Ask the learner which manual check they run most often. That is the build project.
+
+- id: health
+  name: Healthcare and public health
+  roles: [Patient access representative, Community health worker, Health program coordinator, Health data assistant]
+  keywords: [Patient experience, Scheduling, Privacy and confidentiality, Program reporting, Community outreach]
+  where: [LinkedIn, Hospital and clinic career pages, Public health association job boards]
+  ai_task: Turn program activity notes into a draft monthly report, with all personal health information removed first.
+  bullet: {action: Coordinated, result: outreach to 300 families for a vaccination day, impact: doubling turnout from the previous year}
+  story_question: Tell me about a time you improved someone's experience of a service.
+  intro: {role: a public health coordinator focused on community outreach, win: coordinated outreach that doubled turnout at a vaccination day}
+  coach_move: Remind the learner that patient privacy rules come before any AI tool.
+
+- id: finance
+  name: Finance and accounting
+  roles: [Accounts payable specialist, Financial analyst, Staff accountant, Grants and budget assistant]
+  keywords: [Reconciliation, Budgeting, Excel, Variance analysis, Accuracy, Deadlines]
+  where: [LinkedIn, Indeed, Company career pages, Professional accounting bodies]
+  ai_task: Compare monthly spending against budget and draft variance notes for a person to check.
+  bullet: {action: Reconciled, result: 120 vendor accounts in one month, impact: clearing a six-week payment backlog}
+  story_question: Describe a time accuracy really mattered in your work.
+  intro: {role: a finance professional who keeps numbers accurate and on time, win: cleared a six-week payment backlog in one month}
+  coach_move: Practise the "why finance, why here, why you" story until it takes under two minutes.
+
+- id: people
+  name: People and HR
+  roles: [HR coordinator, Recruiting coordinator, People operations assistant, Learning and development assistant]
+  keywords: [Onboarding, Recruiting, HR systems, Employee experience, Confidentiality, Policy]
+  where: [LinkedIn, Indeed, Professional HR associations]
+  ai_task: Draft onboarding checklists and welcome messages from your own policies, for an HR person to approve.
+  bullet: {action: Onboarded, result: 35 new hires in one quarter, impact: with every system ready on day one}
+  story_question: Tell me about a time you made someone's first weeks at work easier.
+  intro: {role: an HR coordinator focused on people operations, win: onboarded 35 new hires with every system ready on day one}
+  coach_move: Swap "I'm a people person" for evidence of business results.
+
+- id: comms
+  name: Marketing and communications
+  roles: [Communications coordinator, Digital marketing assistant, Social media coordinator, Content writer]
+  keywords: [Content creation, Analytics, Social media, Campaigns, Writing and editing, Brand]
+  where: [LinkedIn, Agency career pages, Nonprofit job boards]
+  ai_task: Draft three versions of a weekly newsletter subject line and summary, then pick and edit the best one yourself.
+  bullet: {action: Grew, result: newsletter open rates from 18% to 27%, impact: increasing event sign-ups}
+  story_question: Tell me about a time you used data to change a creative decision.
+  intro: {role: a communications professional who blends writing and analytics, win: grew a newsletter's open rate from 18% to 27%}
+  coach_move: Review the learner's public profiles together before they apply.
+
+- id: public
+  name: Public service
+  roles: [Program assistant, Policy assistant, Community engagement specialist, Contracting support]
+  keywords: [Program delivery, Compliance, Stakeholder engagement, Report writing, Public service]
+  where: [USAJobs, State and city job portals, Government contractor career pages]
+  ai_task: Draft plain-language summaries of long policy documents for a person to verify against the source.
+  bullet: {action: Coordinated, result: outreach across five neighborhoods, impact: reaching 2,000 residents}
+  story_question: Describe a time you worked with partners outside your organization.
+  intro: {role: a public service professional focused on community programs, win: coordinated outreach that reached 2,000 residents}
+  coach_move: Read one job announcement together line by line and map every requirement.
+
+- id: development
+  name: International development and NGOs
+  roles: [Program officer, Monitoring and evaluation assistant, Knowledge management officer, Partnerships associate]
+  keywords: [Monitoring and evaluation, Donor reporting, Partnerships, Capacity building, The SDGs]
+  where: [Devex, ReliefWeb, UN Careers, Idealist, LinkedIn]
+  ai_task: Turn field notes into a draft donor-report section, with sources listed for a person to check.
+  bullet: {action: Facilitated, result: workshops for 120 community leaders, impact: strengthening local project ownership}
+  story_question: Tell me about a time you adapted a plan to a local context.
+  intro: {role: a development professional working on capacity building, win: facilitated workshops for 120 community leaders}
+  coach_move: Help the learner turn field experience into measurable results.
+
+- id: accessibility
+  name: Accessibility and inclusion
+  roles: [Accessibility tester, Digital accessibility coordinator, Inclusion program assistant]
+  keywords: [WCAG 2.2, Section 508, Screen readers, Inclusive design, Accessibility testing]
+  where: [LinkedIn, USAJobs, Accessibility professional association job boards]
+  ai_task: Draft plain-language explanations of accessibility issues found in testing, for a tester to verify.
+  bullet: {action: Audited, result: 40 web pages against WCAG 2.2, impact: making key services usable with a screen reader}
+  story_question: Tell me about a time you made something work for people who were being left out.
+  intro: {role: an accessibility professional who makes digital services usable for everyone, win: audited 40 pages and fixed key barriers}
+  coach_move: Have the learner test with a screen reader themselves and describe what they found.
+
+- id: venture
+  name: Your own business
+  roles: [Founder, Freelancer, Consultant, Contractor]
+  keywords: [Clients, Proposals, Pricing, Grants and funding, Delivery]
+  where: [Local small business development centers, Procurement portals, Your professional network]
+  ai_task: Draft a first proposal outline from your service list and a client's brief, for you to tailor and price.
+  bullet: {action: Launched, result: a consulting service with three paying clients in six months, impact: building a second income stream}
+  story_question: Tell me about a time you won someone's trust and business.
+  intro: {role: a founder building a service business, win: signed three paying clients in my first six months}
+  coach_move: Keep the first offer small enough to deliver well this quarter.

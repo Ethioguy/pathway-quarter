@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ program.title }} · Pathway Careers</title>
+<meta name="description" content="{{ program.promise }}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Pridi:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a href="https://www.sustainablecomms.com/pathwaycareers" class="brand"><img src="sc-logo-horizontal.svg" alt="Sustainable Communications" width="180" height="52"></a>
+    <nav aria-label="Sections">
+      <a href="#program">Program</a>
+      <a href="#tracks">Job types</a>
+      <a href="#tools">Practice</a>
+      <a href="#join">Ways in</a>
+    </nav>
+  </div>
+</header>
+{% macro stripe(cls="band") %}<div class="stripe stripe-{{ cls }}" aria-hidden="true">{% for c in stripe_colors %}<span style="background:{{ c }}"></span>{% endfor %}</div>{% endmacro %}
+{{ stripe() }}
+
+<main id="main">
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="kicker">Pathway Careers</p>
+    <h1>A quarter is enough.</h1>
+    <p class="lead">{{ program.promise }}</p>
+    <ol class="phase-list">
+      {% for p in phases.values() %}
+      <li><b>{{ p.name }}.</b> {{ p.summary }}</li>
+      {% endfor %}
+    </ol>
+    <p><a class="btn" href="#program" data-week="0">Start with week 0</a></p>
+  </div>
+  <figure class="path" aria-labelledby="path-cap">
+    <div class="grid" id="pathGrid">
+      {% for w in program.weeks %}
+      <button class="cell" data-week="{{ w.week }}" style="--c:{{ phases[w.phase].hex }}" aria-label="Week {{ w.week }}: {{ w.title }}"><span class="n">{{ w.week }}</span><span class="t">{{ w.title }}</span></button>
+      {% endfor %}
+    </div>
+    <figcaption id="path-cap"><span id="progressText">0 of {{ program.weeks|length }} builds done</span>. Weeks fill in as you confirm each build.</figcaption>
+  </figure>
+</section>
+
+<section class="band cream" id="tracks" aria-labelledby="tracks-h">
+  <div class="wrap">
+    <h2 id="tracks-h" class="flourish">Choose your job type</h2>
+    <p>The twelve weeks stay the same for everyone. Your job type swaps in its own roles, keywords, places to search, practice examples and AI build idea.</p>
+    <div class="pick" id="pick" role="group" aria-label="Job types">
+      {% for t in tracks %}<button type="button" data-track="{{ t.id }}" aria-pressed="false">{{ t.name }}{% if t.draft %} (draft){% endif %}</button>{% endfor %}
+      <button type="button" data-track="custom" aria-pressed="false">Your own job type</button>
+    </div>
+    <div id="custom" class="custom" hidden>
+      <p><b>Your own job type.</b> You supply the details from real postings and conversations; the page only arranges them. Separate items with commas.</p>
+      <div class="fields">
+        <label>Job type<input id="cName" autocomplete="off" placeholder="Supply chain coordinator"></label>
+        <label>Entry roles<input id="cRoles" autocomplete="off" placeholder="Logistics assistant, inventory analyst"></label>
+        <label>Keywords from postings<input id="cKeywords" autocomplete="off" placeholder="Inventory, forecasting, Excel"></label>
+        <label>Where to search<input id="cWhere" autocomplete="off" placeholder="LinkedIn, company career pages"></label>
+        <label>Task to automate, with your approval<input id="cTask" autocomplete="off" placeholder="Draft a weekly stock summary for me to check"></label>
+        <label>One win with a number<input id="cWin" autocomplete="off" placeholder="reduced stock errors by 30%"></label>
+      </div>
+    </div>
+    <p class="note"><b>Human in the lead:</b> every example here is practice material and a starting point. You decide what is true and right for your real resume, story and introduction.</p>
+  </div>
+</section>
+
+<section class="wrap program" id="program" aria-labelledby="program-h">
+  <h2 id="program-h" class="flourish">The quarter, week by week</h2>
+  <div class="tabs" role="tablist" aria-label="Phases">
+    {% for p in phases.values() %}<button role="tab" type="button" data-phase="{{ p.id }}" style="--c:{{ p.hex }}" aria-selected="false">{{ p.name }}</button>{% endfor %}
+  </div>
+  <article id="week" class="week" aria-live="polite"></article>
+</section>
+
+<section class="band mist" id="tools" aria-labelledby="tools-h">
+  <div class="wrap">
+    <h2 id="tools-h" class="flourish">Practise the three tools</h2>
+    <div class="tools">
+      <div class="tool">
+        <h3>Impact bullet</h3>
+        <p>Action, Result, Impact. Start from the example, then make it yours.</p>
+        <label>Action verb<input id="bA" autocomplete="off"></label>
+        <label>Result, with a number<input id="bR" autocomplete="off"></label>
+        <label>Impact<input id="bI" autocomplete="off"></label>
+        <output id="bOut" class="out" for="bA bR bI"></output>
+        <button type="button" class="btn ghost" data-copy="bOut">Copy</button>
+      </div>
+      <div class="tool">
+        <h3>30-second introduction</h3>
+        <p>One introduction, three rooms.</p>
+        <label>Your name<input id="iName" autocomplete="off" placeholder="Your name"></label>
+        <label>Professional identity<input id="iRole" autocomplete="off"></label>
+        <label>One win<input id="iWin" autocomplete="off"></label>
+        <label>Room<select id="iRoom"><option value="interview">Interview</option><option value="event">Networking event</option><option value="advice">Asking for advice</option></select></label>
+        <output id="iOut" class="out" for="iName iRole iWin iRoom"></output>
+        <button type="button" class="btn ghost" data-copy="iOut">Copy</button>
+      </div>
+      <div class="tool">
+        <h3>STAR plus Reflect story</h3>
+        <p id="sQ">Practice question</p>
+        <label>Situation<input id="sS" autocomplete="off"></label>
+        <label>Task: your role<input id="sT" autocomplete="off"></label>
+        <label>Action: what you did<input id="sAc" autocomplete="off"></label>
+        <label>Result, with a number<input id="sR" autocomplete="off"></label>
+        <label>Reflect: what you learned<input id="sRe" autocomplete="off"></label>
+        <output id="sOut" class="out" for="sS sT sAc sR sRe"></output>
+        <button type="button" class="btn ghost" data-copy="sOut">Copy</button>
+      </div>
+    </div>
+    <p class="note" id="copyMsg" role="status"></p>
+  </div>
+</section>
+
+<section class="wrap" id="join" aria-labelledby="join-h">
+  <h2 id="join-h" class="flourish">Three ways in</h2>
+  <div class="cols">
+    {% for w in program.ways_in %}<div><h3>{{ w.name }}</h3><p>{{ w.text }}</p></div>{% endfor %}
+  </div>
+  <p>Every way in starts with the screening conversation. Bring your task; we will tell you honestly whether an AI helper is the right answer for it.</p>
+  <p><a class="btn" href="https://www.sustainablecomms.com/pathwaycareers">Book a screening conversation</a> <a class="btn ghost" href="https://futureofworkpwc.substack.com/">Read The Future of Work</a></p>
+  {{ stripe("rule") }}
+  <h3>Where the Pathway Careers packages fit</h3>
+  <ul class="pkgs">
+    {% for p in program.packages %}<li><b>{{ p.name }}:</b> {{ p.text }} <span class="weeks">Weeks {{ p.weeks|join(", ") }}</span></li>{% endfor %}
+  </ul>
+</section>
+
+<section class="band cream" aria-labelledby="pr-h">
+  <div class="wrap">
+    <h2 id="pr-h" class="flourish">How we work</h2>
+    <div class="cols">
+      {% for p in program.principles %}<div><h3>{{ p.name }}</h3><p>{{ p.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+</main>
+
+{{ stripe() }}
+<footer class="foot">
+  <div class="wrap">
+    <p><b>{{ program.publisher }}.</b> {{ program.tagline }}</p>
+    <p>Open source: code under the MIT License, program content under CC BY 4.0. The Sustainable Communications name and logo are trademarks and are not covered by these licenses. <a href="https://github.com/Ethioguy/pathway-quarter">Source on GitHub</a>.</p>
+    <p class="small">Your progress is saved only in this browser. Built {{ built }}.</p>
+  </div>
+</footer>
+
+<script id="data" type="application/json">{{ data|tojson_safe|safe }}</script>
+<script src="app.js"></script>
+</body>
+</html>
