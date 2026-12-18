@@ -1,0 +1,102 @@
+/* Sustainable Communications brand tokens (brand guidelines, Oct 2026). Light theme only. */
+:root{
+  --ink:#000;--paper:#fff;--cream:#F0E9C3;--mist:#E8E6E6;--charcoal:#2E2D2D;--coral:#F5635F;--focus:#00689D;
+  --display:Pridi,Georgia,"Times New Roman",serif;
+  --sans:"Proxima Nova",Montserrat,Arial,Helvetica,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/26px var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,50px);line-height:1.1}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.3}
+h3{font-size:22px;line-height:1.3}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--paper);padding:8px;z-index:9}
+.small,.note{font-size:14px;line-height:20px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Header */
+.top .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.brand img{display:block;width:180px;height:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:16px}
+.top nav a{text-decoration:none;padding:10px 0}
+.top nav a:hover{text-decoration:underline}
+
+/* SDG stripe: one per boundary, never text on it */
+.stripe{display:flex}.stripe span{flex:1}
+.stripe-band{height:19px}.stripe-rule{height:4px;margin:32px 0}
+
+/* Section heading flourish: coral zigzag, decorative only */
+.flourish::before{content:"";display:block;width:44px;height:10px;margin-bottom:10px;
+  background:linear-gradient(135deg,transparent 35%,var(--coral) 35% 65%,transparent 65%) 0 0/11px 10px repeat-x}
+
+.band{padding-block:56px}.cream{background:var(--cream)}.mist{background:var(--mist)}
+
+/* Buttons */
+.btn{display:inline-block;background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:5px;
+  padding:11px 16px;min-height:44px;font:600 16px/20px var(--sans);text-decoration:none;cursor:pointer;margin:4px 8px 4px 0}
+.btn.ghost{background:var(--paper);color:var(--ink)}
+button{font:inherit;color:inherit}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-block:48px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.kicker{font-weight:700;margin:0 0 8px}
+.lead{font-size:20px;line-height:30px;max-width:60ch}
+.phase-list{padding-left:22px}.phase-list li{margin-bottom:6px}
+.path{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.cell{border:1px solid var(--ink);background:var(--paper);text-align:left;padding:10px;min-height:96px;
+  display:flex;flex-direction:column;gap:6px;cursor:pointer;border-top:8px solid var(--c)}
+.cell:first-child{grid-column:1/-1;min-height:64px;flex-direction:row;align-items:center;gap:12px}
+.cell .n{font:500 28px/1 var(--display)}
+.cell .t{font-size:14px;line-height:18px;hyphens:auto}
+.cell.done{background:var(--c);color:var(--paper)}
+.cell.current{outline:3px solid var(--ink);outline-offset:-3px}
+figcaption{font-size:14px;margin-top:10px}
+
+/* Track picker */
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.pick button{border:1px solid var(--ink);background:var(--paper);border-radius:5px;padding:10px 14px;min-height:44px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.custom{background:var(--paper);padding:16px;margin-bottom:12px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 16px}
+label{display:block;font-weight:600;font-size:15px;margin-top:10px}
+input,select{display:block;width:100%;margin-top:4px;font:16px/22px var(--sans);padding:10px;border:1px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink)}
+
+/* Weeks */
+.program{padding-block:56px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{border:1px solid var(--ink);border-bottom:6px solid var(--c);background:var(--paper);padding:10px 16px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.week{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;border-top:8px solid var(--c,var(--ink));padding-top:20px}
+@media(max-width:860px){.week{grid-template-columns:minmax(0,1fr)}}
+.week .gain{font-size:20px;line-height:30px}
+.panel{background:var(--mist);padding:16px;margin:16px 0}
+.panel.track{background:var(--cream)}
+.q{margin-bottom:18px}.q p{font-weight:700;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opts button{border:1px solid var(--ink);background:var(--paper);text-align:left;padding:10px 12px;min-height:44px;cursor:pointer}
+.opts button.ok{background:#3F7E44;border-color:#3F7E44;color:var(--paper)}
+.opts button.no{background:var(--mist);text-decoration:line-through}
+.why{font-size:15px;margin-top:6px}
+.confirm{display:flex;gap:10px;align-items:flex-start;font-weight:600;margin-top:16px}
+.confirm input{width:22px;height:22px;margin:2px 0 0;flex:none}
+.wnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+
+/* Tools */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.tool{background:var(--paper);padding:20px}
+.out{display:block;margin:14px 0 6px;padding:12px;background:var(--cream);min-height:48px;font-weight:600}
+
+/* Ways in, principles */
+#join{padding-block:56px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-bottom:16px}
+.pkgs{padding-left:20px}.pkgs li{margin-bottom:8px}.weeks{font-size:14px;margin-left:4px}
+
+/* Footer stays light, per the publisher's preference */
+.foot{background:var(--cream);padding-block:32px}
