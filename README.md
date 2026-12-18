@@ -12,6 +12,18 @@ own work.
 > Long enough to finish something. Short enough that you can't drift.
 > — from [*A Quarter Is Enough*](https://futureofworkpwc.substack.com/p/a-quarter-is-enough), The Future of Work
 
+## From the first cohort
+
+> "This AI training was an eye-opener for me. It helped me see AI from a completely different
+> perspective and understand how we can use it in practical ways to simplify our work, automate
+> tasks, and improve productivity."
+> — Elina, Senior Database Administrator
+
+Elina came to her screening with one task she had always run by hand: a routine readiness check.
+That is the method in one line: bring one real task, and leave with something running on it.
+
+## About this repository
+
 This repository holds the whole program as plain, editable content, and a small Python tool that
 turns it into an accessible website any coach, cohort or organization can run for free.
 

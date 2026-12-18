@@ -12,6 +12,14 @@ promise: >-
   and one AI helper that does a real task from your own work. Long enough to finish
   something. Short enough that you can't drift.
 
+testimonial:
+  quote: >-
+    This AI training was an eye-opener for me. It helped me see AI from a completely different
+    perspective and understand how we can use it in practical ways to simplify our work,
+    automate tasks, and improve productivity.
+  name: Elina
+  role: Senior Database Administrator, first Pathway Careers cohort
+
 principles:
   - name: Human in the lead
     text: >-

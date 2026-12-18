@@ -122,6 +122,12 @@
 </section>
 
 <section class="wrap" id="join" aria-labelledby="join-h">
+  {% if program.testimonial %}
+  <figure class="quote">
+    <blockquote><p>&ldquo;{{ program.testimonial.quote }}&rdquo;</p></blockquote>
+    <figcaption>{{ program.testimonial.name }}, {{ program.testimonial.role }}</figcaption>
+  </figure>
+  {% endif %}
   <h2 id="join-h" class="flourish">Three ways in</h2>
   <div class="cols">
     {% for w in program.ways_in %}<div><h3>{{ w.name }}</h3><p>{{ w.text }}</p></div>{% endfor %}
