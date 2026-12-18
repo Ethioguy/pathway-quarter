@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathway-quarter"
+version = "0.1.0"
+description = "An open-source, human-in-the-lead career and AI build program: one quarter, one target, something real you built."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Fitsum Habtemariam, Sustainable Communications"}]
+dependencies = ["jinja2>=3.1", "pyyaml>=6.0"]
+keywords = ["career", "mentoring", "ai-literacy", "human-in-the-loop", "accessibility", "future-of-work"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Education",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+pathway = "pathway_quarter.cli:main"
+
+[project.urls]
+Homepage = "https://www.sustainablecomms.com/pathwaycareers"
+Newsletter = "https://futureofworkpwc.substack.com/"
+Source = "https://github.com/Ethioguy/pathway-quarter"
+
+[tool.setuptools]
+packages = ["pathway_quarter"]
+
+[tool.setuptools.package-data]
+pathway_quarter = ["content/*.yaml", "templates/*.j2", "static/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
